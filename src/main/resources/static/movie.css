@@ -1,0 +1,138 @@
+body {
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.page-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.page-subtitle {
+    color: #94a3b8;
+    margin: 0;
+}
+
+.add-btn {
+    height: 48px;
+    padding: 0 22px;
+    border-radius: 14px;
+    font-weight: 600;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 24px;
+}
+
+.movie-card {
+    background: #1e293b;
+    border-radius: 22px;
+    padding: 22px;
+    border: 1px solid #334155;
+    transition: 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-3px);
+}
+
+.movie-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.movie-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.movie-genre {
+    background: #2563eb;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.movie-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.movie-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.movie-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 15px;
+}
+
+.label {
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+.description-block {
+    margin-top: 8px;
+}
+
+.movie-description {
+    margin-top: 8px;
+    color: #e2e8f0;
+    line-height: 1.5;
+}
+
+.modal-content {
+    background: #1e293b;
+    color: white;
+    border-radius: 24px;
+    border: 1px solid #334155;
+}
+
+.form-control,
+.form-select {
+    background: #0f172a;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 12px;
+    min-height: 48px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #0f172a;
+    color: white;
+    border-color: #2563eb;
+    box-shadow: none;
+}
+
+textarea.form-control {
+    min-height: 130px;
+}
+
+.btn {
+    border-radius: 12px;
+}
+
+.btn-close {
+    filter: invert(1);
+}

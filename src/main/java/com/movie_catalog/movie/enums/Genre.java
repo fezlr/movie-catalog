@@ -5,8 +5,8 @@ public enum Genre {
     COMEDY,
     DRAMA,
     HORROR,
+    FANTASY,
     SCI_FI,
     THRILLER,
-    ROMANCE,
-    DOCUMENTARY
+    ROMANCE
 }
